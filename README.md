@@ -35,6 +35,10 @@
 
 Tic-Tac-Toe is a two-player game in core Java with a Swing window. The first click places an X, the next an O, and so on. When a round ends, a dialog announces the result and asks whether to play again. The repository includes a prebuilt jar and a Maven project.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/TicTacToe-Game-GUI/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/TicTacToe-Game-GUI" alt="Avatars of the people who contributed to Tic-Tac-Toe"></a>
+</p>
+
 ---
 
 ## Why Tic-Tac-Toe
